@@ -24,7 +24,7 @@ for chemin in RACINE.rglob("*"):
         continue
     texte = chemin.read_text(encoding="utf-8")
     for url in re.findall(r"https?://([^\s\"'<>)`]+)", texte):
-        assert url.startswith(PUBLIES), f"{chemin.name} : adresse à ne pas publier ({url})"
+        assert url == "www.w3.org/2000/svg" or url.startswith(PUBLIES), f"{chemin.name} : adresse à ne pas publier ({url})"
     assert not re.search(r"\b[0-9a-f]{32}\b", texte), f"{chemin.name} : ressemble à une clé"
 
 print("Dépôt prêt à publier.")

@@ -1,5 +1,6 @@
 {
   "name": "second-cerveau",
-  "version": "1.0.1",
+  "version": "1.0.2",
+  "logo": "assets/logo.svg",
   "description": "Relie Antigravity au serveur MCP second-cerveau : consigne permanente et skill relais."
 }

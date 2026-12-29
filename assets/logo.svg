@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="neonGlowFavicon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <filter id="intenseGlowFavicon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .logo-hub {
+        fill: #ffffff;
+        stroke: #0284c7;
+      }
+      .logo-node-ring {
+        stroke: #ffffff;
+      }
+      .logo-node-dot {
+        fill: #0f172a;
+      }
+      .glyph-stroke {
+        stroke: #0284c7;
+      }
+      .glyph-dot {
+        fill: #0284c7;
+      }
+      @media (prefers-color-scheme: dark) {
+        .logo-hub {
+          fill: #0a0e16;
+          stroke: #38bdf8;
+        }
+        .logo-node-ring {
+          stroke: #0a0e16;
+        }
+        .logo-node-dot {
+          fill: #ffffff;
+        }
+        .glyph-stroke {
+          stroke: #38bdf8;
+        }
+        .glyph-dot {
+          fill: #38bdf8;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Geometric Infinity Brain Loop: Continuous Memory Loop + MCP Bridge -->
+  <g transform="translate(256, 256) scale(1.18)">
+    <!-- Infinity / Double Synapse Ribbon (Symbolizing 2nd Brain: Biological Brain + MCP Memory) -->
+    <!-- Left Loop (Organic / Thought) -->
+    <path d="M 0 0 
+             C -60 -90, -160 -90, -160 0 
+             C -160 90, -60 90, 0 0" 
+          fill="none" stroke="url(#neonGlowFavicon)" stroke-width="28" stroke-linecap="round" filter="url(#intenseGlowFavicon)"/>
+
+    <!-- Right Loop (Deterministic / MCP Local Memory) -->
+    <path d="M 0 0 
+             C 60 90, 160 90, 160 0 
+             C 160 -90, 60 -90, 0 0" 
+          fill="none" stroke="url(#neonGlowFavicon)" stroke-width="28" stroke-linecap="round" filter="url(#intenseGlowFavicon)"/>
+
+    <!-- Circuit Points on Left Loop -->
+    <circle cx="-160" cy="0" r="16" fill="#38bdf8" class="logo-node-ring" stroke-width="6"/>
+    <circle cx="-110" cy="-60" r="9" class="logo-node-dot"/>
+    <circle cx="-110" cy="60" r="9" fill="#38bdf8"/>
+
+    <!-- Sockets / Tool Ports on Right Loop (The 12 MCP Tools represented by nodes) -->
+    <circle cx="160" cy="0" r="16" fill="#34d399" class="logo-node-ring" stroke-width="6"/>
+    <circle cx="110" cy="60" r="9" class="logo-node-dot"/>
+    <circle cx="110" cy="-60" r="9" fill="#818cf8"/>
+
+    <!-- Center Intersecting MCP Hub (Where AI Agent connects to SQLite Memory) -->
+    <circle cx="0" cy="0" r="38" class="logo-hub" stroke-width="6"/>
+    
+    <!-- Binary / Memory Glyph at the intersection -->
+    <g transform="scale(0.9)">
+      <path d="M -12 -12 L 0 -22 L 12 -12 L 12 12 L 0 22 L -12 12 Z" fill="none" class="glyph-stroke" stroke-width="3.5"/>
+      <circle cx="0" cy="0" r="5" class="glyph-dot"/>
+    </g>
+  </g>
+</svg>
+
