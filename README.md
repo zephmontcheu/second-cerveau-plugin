@@ -21,6 +21,8 @@ Active ensuite la mise à jour automatique dans `/plugin` → Marketplaces → `
 agy plugin install https://github.com/zephmontcheu/second-cerveau-plugin
 ```
 
+Antigravity ne met pas ce plugin à jour seul : relance cette commande quand `rules/` ou `skills/` change.
+
 ## Modifier
 
 Lance `python3 verifier.py` avant de pousser. Si `rules/` ou `skills/` change, augmente aussi `version` dans `plugin.json`.
