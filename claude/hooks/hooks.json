@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [{ "type": "command", "command": "cat \"${CLAUDE_PLUGIN_ROOT}/demarrage.txt\"", "timeout": 5 }] }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "cat \"${CLAUDE_PLUGIN_ROOT}/rappel.txt\"", "timeout": 5 }] }
+    ]
+  }
+}

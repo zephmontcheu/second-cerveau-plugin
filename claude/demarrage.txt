@@ -1,0 +1,1 @@
+Second cerveau : disponible par le serveur MCP second-cerveau, dont les instructions font foi. N'appelle pas ce serveur tant qu'aucune demande, aucun travail concret ni aucune information durable ne le justifie. Au premier usage, charge le skill second-cerveau, puis appelle contexte().

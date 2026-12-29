@@ -1,0 +1,12 @@
+{
+  "name": "second-cerveau-plugin",
+  "description": "Relie les agents au serveur MCP second-cerveau.",
+  "owner": { "name": "zephmontcheu" },
+  "plugins": [
+    {
+      "name": "second-cerveau",
+      "source": "./claude",
+      "description": "Hooks de démarrage et de rappel pour le serveur MCP second-cerveau."
+    }
+  ]
+}

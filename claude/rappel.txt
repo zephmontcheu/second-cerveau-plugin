@@ -1,0 +1,1 @@
+Second cerveau : si ce tour produit un resultat concret, y compris dans une conversation reprise, applique la partie avancement du skill second-cerveau (tache existante, morceaux termines, side-quest sinon). Signale toute ecriture echouee.

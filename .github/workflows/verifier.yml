@@ -1,0 +1,14 @@
+name: Vérifier
+on: [push, pull_request]
+jobs:
+  verifier:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - run: python verifier.py
+      - run: python migration/test_retirer.py
