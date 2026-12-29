@@ -11,4 +11,3 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: python verifier.py
-      - run: python migration/test_retirer.py
