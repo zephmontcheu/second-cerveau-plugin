@@ -87,7 +87,7 @@ def migrer(maison: Path) -> list[str]:
         if source.exists() or source.is_symlink():
             copie = sauvegarde / nom
             copie.parent.mkdir(parents=True, exist_ok=True)
-            source.rename(copie)
+            shutil.move(str(source), str(copie))
             actions.append(f"rangé : {nom}")
     return actions
 
