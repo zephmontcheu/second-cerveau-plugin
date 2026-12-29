@@ -5,6 +5,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent
 PUBLIES = ("github.com/zephmontcheu/second-cerveau-plugin", "raw.githubusercontent.com/zephmontcheu/second-cerveau-plugin")
+IMAGES_BINAIRES = frozenset({".png", ".jpg", ".jpeg", ".webp"})
 
 for nom in ("demarrage.txt", "rappel.txt"):
     texte = (RACINE / "claude" / nom).read_text(encoding="utf-8")
@@ -20,7 +21,7 @@ for plugin in json.loads((RACINE / ".claude-plugin/marketplace.json").read_text(
     assert (RACINE / plugin["source"] / ".claude-plugin/plugin.json").is_file(), f"plugin absent : {plugin['source']}"
 
 for chemin in RACINE.rglob("*"):
-    if not chemin.is_file() or ".git" in chemin.relative_to(RACINE).parts:
+    if not chemin.is_file() or ".git" in chemin.relative_to(RACINE).parts or chemin.suffix.lower() in IMAGES_BINAIRES:
         continue
     texte = chemin.read_text(encoding="utf-8")
     for url in re.findall(r"https?://([^\s\"'<>)`]+)", texte):
